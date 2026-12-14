@@ -1,0 +1,8 @@
+# screenshots of the third-party reference site: kept locally, not published
+reference/screenshots/
+# local tooling output
+__pycache__/
+tools/product-accents.json
+.vercel
+.DS_Store
+Thumbs.db

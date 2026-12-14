@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product – Amaltas Home</title>
+<link rel="icon" href="assets/img/brand/flower_gold.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;700&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="product">
+<div data-slot="header"></div>
+
+<main class="product-area">
+  <div class="base-row">
+    <!-- left: sticky full-height gallery -->
+    <div class="product-column">
+      <div class="product-images">
+        <div class="slides"></div>
+        <button class="arrow prev" type="button" aria-label="Previous image"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M17 9H1M8 2L1 9l7 7"/></svg></button>
+        <button class="arrow next" type="button" aria-label="Next image"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M1 9h16M10 2l7 7-7 7"/></svg></button>
+        <div class="counter"></div>
+      </div>
+    </div>
+
+    <!-- right: details -->
+    <div class="product-details-col">
+      <div class="product-details">
+        <ul class="breadcrumb"><li><a href="shop.html?cat=prints">Shop</a></li><li><a class="crumb-cat" href="#">Prints</a></li><li class="crumb-here"></li></ul>
+        <div class="product-header">
+          <p class="p-ref"></p>
+          <h1 class="p-name"></h1>
+          <a class="btn btn-sm-case" href="contact.html#form">See it in my room</a>
+        </div>
+
+        <div class="base-info">
+          <p class="price p-price"></p>
+          <div class="swatches" aria-label="Other designs"></div>
+          <div class="actions-row">
+            <button class="wish-link" type="button"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.1"><path d="M8 14.3S1.2 10.2 1.2 5.6A3.6 3.6 0 0 1 8 3.9a3.6 3.6 0 0 1 6.8 1.7C14.8 10.2 8 14.3 8 14.3z"/></svg>Add to wishlist</button>
+            <a class="btn btn-lg" href="#" data-todo="connect to cart">Order sample</a>
+            <a class="btn btn-lg" href="#" data-todo="metre calculator">Calculate metres</a>
+          </div>
+          <div class="bot"><span class="p-cat"></span><span class="availability">7 – 10 working days</span></div>
+        </div>
+
+        <div class="product-body">
+          <div class="product-cols">
+            <p class="p-desc"></p>
+            <dl>
+              <dt>Collection</dt><dd class="p-coll"></dd>
+              <dt>Width</dt><dd>140 cm</dd>
+              <dt>Repeat</dt><dd>64 cm</dd>
+              <dt>Composition</dt><dd>100% linen</dd>
+              <dt>Made in</dt><dd>India</dd>
+            </dl>
+          </div>
+          <div class="accordion">
+            <details><summary>Care</summary><div class="acc-body">Dry clean or gentle cold wash. Iron on the reverse while slightly damp. Keep out of strong direct sunlight to protect the colour.</div></details>
+            <details><summary>Shipping and returns</summary><div class="acc-body">Samples are dispatched from Dubai. Made-to-order lengths ship in 7–10 working days. Cut lengths cannot be returned.</div></details>
+            <details><summary>Shop Your Room Design</summary><div class="acc-body">Not sure how much you need, or what to pair it with? Send us one photo of your room and we will design it around you.</div></details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section-colourways">
+    <h2 data-reveal>More designs</h2>
+    <div class="colourways carousel">
+      <button class="arr prev" data-prev type="button" aria-label="Previous"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M17 9H1M8 2L1 9l7 7"/></svg></button>
+      <div class="track"></div>
+      <button class="arr next" data-next type="button" aria-label="Next"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M1 9h16M10 2l7 7-7 7"/></svg></button>
+    </div>
+  </section>
+
+  <section class="section-room"><img alt="" data-reveal></section>
+</main>
+
+<div data-slot="footer"></div>
+<script src="js/data.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prints – Amaltas Home</title>
+<link rel="icon" href="assets/img/brand/flower_gold.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;700&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop">
+<div data-slot="header"></div>
+
+<main class="page-top">
+  <ul class="breadcrumb"><li><a href="shop.html?cat=prints">Shop</a></li><li class="here">Prints</li></ul>
+
+  <div class="shop-head">
+    <h1 data-reveal>Prints</h1>
+    <a class="btn" href="index.html#shop-your-room">Shop your room design</a>
+    <p class="intro" data-reveal></p>
+  </div>
+
+  <div class="toolbar">
+    <button class="filters-toggle chev" type="button">Filters <svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 3l4 4 4-4"/></svg></button>
+    <div class="right">
+      <button class="shot-toggle active" data-shot="flat" type="button">Flat Shot <i></i></button>
+      <button class="shot-toggle" data-shot="room" type="button">Room Shot <i></i></button>
+      <div class="sort">
+        <button class="chev" type="button"><span class="sort-label">Latest</span> <svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 3l4 4 4-4"/></svg></button>
+        <ul><li><a href="#" data-sort="latest">Latest</a></li><li><a href="#" data-sort="az">Name A–Z</a></li><li><a href="#" data-sort="za">Name Z–A</a></li></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="filters-panel">
+    <ul class="groups">
+      <li><a href="#" class="active" data-group="cat">Categories</a></li>
+      <li><a href="#" data-group="coll">Collections</a></li>
+      <li><a href="#" data-group="style">Styles</a></li>
+      <li><a href="#" data-group="col">Colours</a></li>
+      <li><a href="#" data-group="room">Rooms</a></li>
+      <li><a href="shop.html?cat=prints">Best Sellers</a></li>
+    </ul>
+    <ul class="options show" data-group="cat"><li><a href="shop.html?cat=prints">Prints</a></li><li><a href="shop.html?cat=fabrics">Fabrics</a></li><li><a href="shop.html?cat=upholstery">Upholstery</a></li><li><a href="shop.html?cat=homewares">Homewares</a></li></ul>
+    <ul class="options" data-group="coll"><li><a href="shop.html?cat=prints">The Prints of India</a></li><li><a href="shop.html?cat=fabrics">The Mughal Garden</a></li><li><a href="shop.html?cat=fabrics">The Rose Courtyard</a></li><li><a href="shop.html?cat=upholstery">Malabar</a></li></ul>
+    <ul class="options" data-group="style"><li><a href="#">Botanical</a></li><li><a href="#">Toile</a></li><li><a href="#">Stripes</a></li><li><a href="#">Buti</a></li></ul>
+    <ul class="options" data-group="col"><li><a href="#">Ivory</a></li><li><a href="#">Gold / Ochre</a></li><li><a href="#">Green</a></li><li><a href="#">Indigo / Blue</a></li><li><a href="#">Rose / Blush</a></li><li><a href="#">Sepia</a></li></ul>
+    <ul class="options" data-group="room"><li><a href="#">Living room</a></li><li><a href="#">Bedroom</a></li><li><a href="#">Dining</a></li><li><a href="#">Kids</a></li></ul>
+  </div>
+
+  <div class="product-grid"></div>
+</main>
+
+<div data-slot="footer"></div>
+<script src="js/data.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

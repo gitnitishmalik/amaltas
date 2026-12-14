@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact – Amaltas Home</title>
+<link rel="icon" href="assets/img/brand/flower_gold.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;700&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<div data-slot="header"></div>
+<main>
+  <div class="page-title"><h1 data-reveal>Contact</h1></div>
+  <p class="contact-intro" data-reveal>We will be glad to help with any request,<br><a class="link-under" href="#form">fill the form</a> to tell us about your home.</p>
+
+  <div class="contact-grid">
+    <div data-reveal><h3>Studio &amp; Showroom</h3><p>Dubai, United Arab Emirates<br>[address to be confirmed]<br>[phone]<br>[email]</p></div>
+    <div data-reveal><h3>Customer Care</h3><p>Contact us and we will reply<br>to you personally.<br><br>[phone / WhatsApp]<br>[email]</p></div>
+    <div data-reveal><h3>Shop Your Room Design</h3><p>Send us one photo of your room<br>and answer a short survey.<br>We send back a design for your home.</p></div>
+    <div data-reveal><h3>Trade</h3><p>Interior designers, architects<br>and hospitality projects:<br>[trade email]</p></div>
+  </div>
+
+  <form class="contact-form" id="form" action="#" data-todo="connect to a form handler or email service">
+    <h2 data-reveal>Tell us about your room</h2>
+    <div class="field"><input type="text" name="name" placeholder="Name" aria-label="Name" required></div>
+    <div class="field"><input type="email" name="email" placeholder="Email" aria-label="Email" required></div>
+    <div class="field"><input type="tel" name="phone" placeholder="Phone / WhatsApp" aria-label="Phone"></div>
+    <div class="field"><select name="topic" aria-label="Topic"><option>Shop Your Room Design</option><option>Swatch Box</option><option>An order</option><option>Trade enquiry</option><option>Something else</option></select></div>
+    <div class="field"><textarea name="message" placeholder="Message" aria-label="Message"></textarea></div>
+    <button class="btn btn-lg" type="submit">Send</button>
+  </form>
+</main>
+<div data-slot="footer"></div>
+<script src="js/data.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
