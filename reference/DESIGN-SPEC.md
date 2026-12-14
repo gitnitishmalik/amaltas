@@ -25,8 +25,8 @@ This document records the **design system**: layout, spacing, type scale, behavi
 ### Typefaces
 | Use | Reference font | Amaltas template uses |
 |---|---|---|
-| Everything (UI, headings) | **Supreme LL** (Lineto, licensed) | **Jost** (Google Fonts, free; close geometric match) |
-| Journal titles and long-form text | **Heldane Text** (Klim, licensed) | **Newsreader** (Google Fonts, free) |
+| Everything (UI, headings) | **Supreme LL** (Lineto, licensed) | UI: **Jost**; headings: **Cormorant Garamond** and **Playfair Display** (from the Amaltas mock-up) |
+| Journal titles and long-form text | **Heldane Text** (Klim, licensed) | **Lato** for reading text, **Marcellus** for statements (from the Amaltas mock-up) |
 
 Weights: 400 for almost everything, 500 for small uppercase labels, 700 for footer column headings.
 

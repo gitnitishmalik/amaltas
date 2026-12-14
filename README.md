@@ -38,7 +38,18 @@ Double-click `site/index.html`, which works straight from disk. For hosting, upl
 - Reveal-on-scroll motion, cookie bar, and responsive layouts at the same 768 / 1090 / 1340px breakpoints.
 
 ## What was deliberately not copied
-Coordonné's **logo, photography, videos, product names and text** are their property, so none of it is in `site/`. Their fonts (Supreme LL and Heldane Text) are paid licences, so the template uses the free Google fonts **Jost** and **Newsreader**, which look very similar. If you buy licences for the originals, change `--sans` and `--serif` at the top of `css/style.css`.
+Coordonné's **logo, photography, videos, product names and text** are their property, so none of it is in `site/`. Their fonts (Supreme LL and Heldane Text) are paid licences and aren't used.
+
+## Fonts (matched to the Amaltas design mock-up, all free Google Fonts)
+| Variable in `css/style.css` | Font | Used for |
+|---|---|---|
+| `--display` | Playfair Display 700 / 700 italic | full-screen section titles and banners ("Shop Your / *Room Design*") |
+| `--heading` | Cormorant Garamond 500 / italic | page titles, section headings, product name, prices (old-style numerals) |
+| `--accent` | Marcellus | statement lines, hero captions, footer tagline |
+| `--sans` | Jost | navigation, buttons, small uppercase labels |
+| `--read` | Lato (regular, bold, italic) | reading text: journal, product description, about, contact |
+
+Wrap words in `<em>` inside a heading to get the italic accent the mock-up uses; on the green sections it turns gold.
 
 ## Placeholders to replace before launch
 - `js/data.js`: **ref codes, prices (AED), lead times**. The names and collections come from Amaltas' Instagram, but every number is a placeholder.

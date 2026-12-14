@@ -193,7 +193,7 @@
           <button class="wish${wishes.has(p.slug) ? " on" : ""}" data-slug="${p.slug}" type="button" aria-label="Add ${p.name} to wishlist">${ICON.heart}</button>
           <a class="card" href="product.html?p=${p.slug}">
             <div class="img"><img src="assets/img/products/${p.slug}-${a}.jpg" alt="${p.name}" loading="lazy"><img class="alt" src="assets/img/products/${p.slug}-${b}.jpg" alt="" loading="lazy"></div>
-            <h2 class="name">${p.name}</h2>
+            <h2 class="name">${p.name}</h2><span class="coll">${p.collection}</span>
           </a></div>`;
       }).join("");
       $$(".wish", grid).forEach(w => w.addEventListener("click", () => {

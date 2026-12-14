@@ -23,10 +23,18 @@
   --gold: #d6b26e;
   --ivory: #fbf8f2;
 
-  /* type: free stand-ins for the reference's licensed faces
-     Supreme LL  -> Jost        Heldane Text -> Newsreader */
+  /* type system matched to the Amaltas design mock-up
+     --display  Playfair Display  big banner titles ("Shop / Room Designs")
+     --heading  Cormorant Garamond  section + page headings, prices ("Get your room designed, from a photograph")
+     --accent   Marcellus  statement lines ("Amaltas is named after the Indian laburnum...")
+     --sans     Jost  navigation, buttons, labels ("EXPLORE NOW", "OUR STORY")
+     --read     Lato  reading text, journal titles + italic excerpts */
+  --display: "Playfair Display", "Georgia", serif;
+  --heading: "Cormorant Garamond", "Garamond", "Georgia", serif;
+  --accent: "Marcellus", "Optima", serif;
   --sans: "Jost", "Futura", "Century Gothic", sans-serif;
-  --serif: "Newsreader", "Georgia", serif;
+  --read: "Lato", "Helvetica Neue", Arial, sans-serif;
+  --serif: var(--read);
 
   --ease-line: cubic-bezier(0, .97, .43, 1);
   --header-h: 6rem;
@@ -49,12 +57,16 @@ a:hover { color: inherit; text-decoration: underline; }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 ul { margin: 0; padding: 0; list-style: none; }
 h1, .h1, h2, .h2, h3, .h3, h4, h5, p { margin: 0; font-weight: 400; }
-h1, .h1 { font-size: 3.2rem; line-height: 1.2; }
-h2, .h2 { font-size: 2.4rem; line-height: 1.2; }
+h1, .h1 { font-size: 3.8rem; line-height: 1.1; }
+h2, .h2 { font-size: 3rem; line-height: 1.1; }
+h1, .h1, h2, .h2 { font-family: var(--heading); font-weight: 500; }
+h1 em, .h1 em, h2 em, .h2 em { font-style: italic; }
 @media (min-width: 768px) {
-  h1, .h1 { font-size: 5.2rem; }
-  h2, .h2 { font-size: 4rem; }
+  h1, .h1 { font-size: 6rem; }
+  h2, .h2 { font-size: 4.8rem; }
 }
+.kicker-caps { font: 500 1.1rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .3em; }
+.on-green em, .gold-em em { color: var(--gold); }
 .serif { font-family: var(--serif); }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .container { width: 100%; max-width: 132rem; margin: 0 auto; padding: 0 1.9rem; }
@@ -75,12 +87,12 @@ main { flex: 1 0 auto; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center;
   padding: 1.1rem 2rem 1.3rem; border: 1px solid var(--text); color: var(--text);
-  font: 500 1rem/1.2 var(--sans); text-transform: uppercase; letter-spacing: .02em;
+  font: 500 1.1rem/1.2 var(--sans); text-transform: uppercase; letter-spacing: .12em;
   background: transparent; transition: background-color .3s, color .3s;
 }
 .btn:hover { background: var(--text); color: var(--white); text-decoration: none; }
-.btn-lg { font-size: 1.4rem; text-transform: none; padding: 1.4rem .5rem 1.6rem; }
-.btn-sm-case { font-size: 1.4rem; text-transform: none; padding: .4rem 3rem .6rem; }
+.btn-lg { font-size: 1.4rem; text-transform: none; letter-spacing: .04em; padding: 1.4rem .5rem 1.6rem; }
+.btn-sm-case { font-size: 1.4rem; text-transform: none; letter-spacing: .04em; padding: .4rem 3rem .6rem; }
 
 /* ==========================================================================
    HEADER
@@ -241,10 +253,11 @@ input[type=search]::-webkit-search-cancel-button, input[type=search]::-webkit-se
 .section-intro.shown .background-img { transform: scale(1); opacity: 1; }
 .section-intro .centered-img { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 80%; height: 70%; max-width: 43.5rem; max-height: 54rem; object-fit: cover; z-index: 2; }
 .section-intro-body { position: relative; z-index: 5; flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 8rem 2rem; }
-.section-intro .h1 { font-size: 4.4rem; line-height: 1.1; margin: auto; }
-@media (min-width: 768px) { .section-intro .h1 { font-size: 8rem; } }
-.section-intro .h2 { font-size: 3.2rem; }
-@media (min-width: 768px) { .section-intro .h2 { font-size: 5.2rem; } }
+.section-intro .h1 { font: 700 4.6rem/1.02 var(--display); margin: auto; text-shadow: 0 0 4rem rgba(0, 0, 0, .18); }
+@media (min-width: 768px) { .section-intro .h1 { font-size: 8.4rem; } }
+.section-intro .h1 em { font-style: italic; }
+.section-intro .h2 { font-size: 3.6rem; }
+@media (min-width: 768px) { .section-intro .h2 { font-size: 6rem; } }
 .section-intro .bottom-text { position: relative; z-index: 5; padding: 0 3rem 5rem; font-size: 1.8rem; }
 @media (min-width: 768px) { .section-intro .bottom-text { font-size: 2rem; } }
 .section-intro .bottom-text.top { position: absolute; top: 3.8rem; left: 4.7rem; padding: 0; text-align: left; }
@@ -257,7 +270,7 @@ input[type=search]::-webkit-search-cancel-button, input[type=search]::-webkit-se
 .video-hold { position: absolute; inset: 0; z-index: 0; }
 .video-hold video { width: 100%; height: 100%; object-fit: cover; }
 .hero .cover-wrapper, .about-hero .cover-wrapper { min-height: 100vh; min-height: 100svh; }
-.hero .captions { position: absolute; left: 0; right: 0; bottom: 5.6rem; z-index: 5; text-align: center; color: var(--white); font-size: 2.2rem; padding: 0 2rem; }
+.hero .captions { position: absolute; left: 0; right: 0; bottom: 5.6rem; z-index: 5; text-align: center; color: var(--white); font-family: var(--accent); font-size: 2.2rem; padding: 0 2rem; }
 @media (min-width: 768px) { .hero .cover-wrapper, .about-hero .cover-wrapper { min-height: 100vh; min-height: 100svh; }
 .hero .captions { font-size: 3.2rem; bottom: 5.2rem; } }
 .hero .captions span { position: absolute; left: 0; right: 0; bottom: 0; opacity: 0; transform: translateY(1rem); transition: opacity .8s, transform .8s; text-shadow: 0 0 3rem rgba(0, 0, 0, .25); }
@@ -322,9 +335,10 @@ input[type=search]::-webkit-search-cancel-button, input[type=search]::-webkit-se
 .mosaic-block .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.2); opacity: 0; transition: .9s; }
 .section-mosaic.shown .bg { transform: scale(1); opacity: 1; }
 .mosaic-block .text-holder { position: relative; z-index: 10; flex: 1; display: flex; flex-direction: column; }
-.mosaic-block .kicker { font-size: 1.8rem; }
-.mosaic-block .titlte { font-size: 3.6rem; margin: auto 0 0; text-align: center; }
-@media (min-width: 768px) { .mosaic-block .titlte { font-size: 5.2rem; } }
+.mosaic-block .kicker { font: 500 1.2rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .3em; }
+.mosaic-block .titlte { font: 700 4rem/1.05 var(--display); margin: auto 0 0; text-align: center; }
+@media (min-width: 768px) { .mosaic-block .titlte { font-size: 6.4rem; } }
+.mosaic-block .titlte em { font-style: italic; }
 
 /* ==========================================================================
    JOURNAL teaser + page (serif, as on the reference)
@@ -338,9 +352,9 @@ input[type=search]::-webkit-search-cancel-button, input[type=search]::-webkit-se
 .journal-item .img { position: relative; padding-bottom: 70%; overflow: hidden; background: var(--placeholder); }
 .journal-item .img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .8s; }
 .journal-item:hover .img img { transform: scale(1.1); }
-.journal-item .item-title { margin: 2.5rem 0 1.8rem; font: 400 3.2rem/1.2 var(--serif); text-align: center; }
-@media (min-width: 768px) { .journal-item .item-title { font-size: 4rem; } }
-.journal-item .excerpt { color: var(--text); }
+.journal-item .item-title { margin: 2.5rem 0 1.4rem; font: 700 2.2rem/1.25 var(--read); text-align: center; color: var(--green); }
+@media (min-width: 768px) { .journal-item .item-title { font-size: 2.6rem; } }
+.journal-item .excerpt { font: italic 400 1.6rem/1.45 var(--read); color: var(--green); text-align: center; }
 .journal-item .more { display: block; margin-top: 1.7rem; text-align: center; font-family: var(--sans); font-size: 1.8rem; }
 .section-journal .link-holder { margin-top: 0; font-size: 1.8rem; }
 
@@ -394,7 +408,7 @@ input[type=search]::-webkit-search-cancel-button, input[type=search]::-webkit-se
 .breadcrumb a:hover { text-decoration: none; border-color: transparent; }
 .shop-head { text-align: center; padding: 4.5rem 1.9rem 0; }
 .shop-head h1 { margin-bottom: 3.6rem; }
-.shop-head .intro { max-width: 60rem; margin: 4.4rem auto 0; font-size: 1.8rem; line-height: 1.2; }
+.shop-head .intro { max-width: 60rem; margin: 4.4rem auto 0; font: 400 1.7rem/1.5 var(--read); }
 .toolbar { display: flex; align-items: center; justify-content: space-between; padding: 9.5rem 4.2rem 2.4rem; font-size: 1.8rem; }
 @media (max-width: 767.98px) { .toolbar { padding: 6rem 1.9rem 2rem; flex-wrap: wrap; gap: 1.6rem; } }
 .toolbar .chev { display: inline-flex; align-items: center; gap: 1.2rem; }
@@ -460,15 +474,14 @@ input[type=search]::-webkit-search-cancel-button, input[type=search]::-webkit-se
 .product-header { display: flex; flex-direction: column; justify-content: center; text-align: center; min-height: 40vh; padding: 4rem 0 6rem; transition: opacity .7s .6s; }
 @media (min-width: 1090px) { .product-header { min-height: calc(100vh - 33.2rem); } }
 body:not(.loaded) .product-header, body:not(.loaded) .base-info { opacity: 0; }
-.product-header .ref { font-size: 2rem; }
-@media (min-width: 1090px) { .product-header .ref { font-size: 2.6rem; } }
+.product-header .p-ref { font: 500 1.1rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .3em; color: var(--grey); margin-bottom: 1.4rem; }
 .product-header h1 { line-height: 1.2; }
-@media (min-width: 1090px) { .product-header h1 { font-size: 5.6rem; } }
+@media (min-width: 1090px) { .product-header h1 { font-size: 6.4rem; } }
 .product-header .btn { align-self: center; margin-top: 4rem; }
 .base-info { margin: 0 -1.9rem; padding: 2.4rem 1.9rem; background: var(--white); transition: opacity .3s .7s; }
 @media (min-width: 1090px) { .base-info { margin: 0 -4.8rem; padding: 2.4rem 4rem; position: sticky; bottom: 0; z-index: 2; } }
-.base-info .price { font-size: 1.6rem; margin-bottom: 1.7rem; color: var(--black); }
-@media (min-width: 1090px) { .base-info .price { font-size: 2rem; margin-bottom: 2.2rem; } }
+.base-info .price { font: 500 2.4rem/1.1 var(--heading); font-variant-numeric: oldstyle-nums; margin-bottom: 1.7rem; color: var(--black); }
+@media (min-width: 1090px) { .base-info .price { font-size: 3rem; margin-bottom: 2.2rem; } }
 .swatches { display: flex; flex-wrap: wrap; gap: .2rem; margin-bottom: 1.5rem; }
 .swatches a { display: block; width: 3.6rem; height: 3.6rem; padding: .2rem; border-radius: 50%; }
 .swatches span { display: block; width: 100%; height: 100%; border-radius: 50%; background-size: cover; background-position: center; border: .2rem solid transparent; }
@@ -483,7 +496,7 @@ body:not(.loaded) .product-header, body:not(.loaded) .base-info { opacity: 0; }
 .base-info .bot { display: flex; justify-content: space-between; font-size: 1rem; font-weight: 500; text-transform: uppercase; letter-spacing: .045em; }
 .base-info .bot .availability { color: var(--grey); }
 .product-body { padding: 11rem 0 6rem; }
-.product-cols { display: grid; gap: 3rem; font-size: 1.8rem; line-height: 1.25; }
+.product-cols { display: grid; gap: 3rem; font: 400 1.7rem/1.55 var(--read); }
 @media (min-width: 768px) { .product-cols { grid-template-columns: 1fr 1fr; font-size: 2rem; } }
 .product-cols dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: .6rem 2rem; font-size: 1.6rem; }
 .product-cols dt { color: var(--grey); }
@@ -515,23 +528,23 @@ body:not(.loaded) .product-header, body:not(.loaded) .base-info { opacity: 0; }
    ========================================================================== */
 .page-title { text-align: center; padding: 12rem 1.9rem 6rem; }
 @media (min-width: 768px) { .page-title { padding: 13.4rem 1.9rem 7rem; } }
-.statement { max-width: 92rem; margin: 0 auto; padding: 14rem 1.9rem; text-align: center; font-size: 2.8rem; line-height: 1.2; }
-@media (min-width: 768px) { .statement { font-size: 4.4rem; } }
+.statement { max-width: 92rem; margin: 0 auto; padding: 14rem 1.9rem; text-align: center; font: 400 2.6rem/1.3 var(--accent); }
+@media (min-width: 768px) { .statement { font-size: 3.8rem; } }
 .wide-img { max-width: 98rem; margin: 0 auto 14rem; padding: 0 1.9rem; }
 .wide-img img { width: 100%; aspect-ratio: 98 / 72; object-fit: cover; }
 .text-image { display: grid; gap: 4rem; align-items: center; max-width: 120rem; margin: 0 auto 14rem; padding: 0 1.9rem; }
 @media (min-width: 768px) { .text-image { grid-template-columns: 1fr 1fr; gap: 8rem; } .text-image.flip .txt { order: 2; } }
 .text-image .txt h2 { margin-bottom: 2.4rem; }
-.text-image .txt p { font: 400 2rem/1.3 var(--serif); margin-bottom: 1.6rem; }
+.text-image .txt p { font: 400 1.7rem/1.6 var(--read); margin-bottom: 1.6rem; }
 .text-image img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
-.about-hero .label { display: block; font-size: 1.4rem; margin-bottom: 1.5rem; }
-@media (min-width: 768px) { .about-hero .label { font-size: 2rem; } }
+.about-hero .label { display: block; font: 500 1.1rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .3em; margin-bottom: 2rem; }
+@media (min-width: 768px) { .about-hero .label { font-size: 1.3rem; } }
 
-.contact-intro { text-align: center; font-size: 1.8rem; line-height: 1.3; margin-top: -2rem; }
+.contact-intro { text-align: center; font: 400 1.7rem/1.5 var(--read); margin-top: -2rem; }
 .contact-grid { display: grid; gap: 6rem 4rem; max-width: 80rem; margin: 8rem auto 10rem; padding: 0 1.9rem; text-align: center; }
 @media (min-width: 768px) { .contact-grid { grid-template-columns: 1fr 1fr; } }
-.contact-grid h3 { font-size: 1.8rem; font-weight: 500; margin-bottom: 2.2rem; }
-.contact-grid p { font: 400 1.7rem/1.35 var(--serif); }
+.contact-grid h3 { font: 500 1.4rem/1.3 var(--sans); text-transform: uppercase; letter-spacing: .12em; margin-bottom: 2rem; }
+.contact-grid p { font: 400 1.6rem/1.5 var(--read); }
 .contact-form { max-width: 62rem; margin: 0 auto 12rem; padding: 0 1.9rem; }
 .contact-form h2 { text-align: center; margin-bottom: 5rem; }
 .contact-form .field { margin-bottom: 3rem; }
@@ -546,3 +559,17 @@ body:not(.loaded) .product-header, body:not(.loaded) .base-info { opacity: 0; }
 .cookie-bar.show { transform: none; }
 .cookie-bar .row { display: flex; gap: 1rem; margin-top: 1.4rem; }
 .cookie-bar .btn { flex: 1; padding: .9rem 1rem 1rem; }
+
+/* ==========================================================================
+   TYPE OVERRIDES matched to the Amaltas mock-up
+   ========================================================================== */
+.main-nav .submain-menu, .sblock .submenu { font-family: var(--heading); font-weight: 500; }
+.main-nav .submain-menu { font-size: calc(2.2rem + 1.2vh + 1.2vw); line-height: 1.12; }
+.product-item .name { font: 500 1.5rem/1.3 var(--sans); text-transform: uppercase; letter-spacing: .08em; }
+@media (min-width: 1090px) { .product-item .name { font-size: 1.6rem; } }
+.product-item .coll { display: block; margin-top: .3rem; text-align: center; font: 400 1.4rem/1.3 var(--read); color: var(--grey); }
+.colourways .slide .nm { font: 500 1.4rem/1.3 var(--sans); text-transform: uppercase; letter-spacing: .08em; }
+.section-community .sub, .section-inspire .inspire-card .cap { font-family: var(--read); }
+.footer-cell h4 { font: 500 1.3rem/1.3 var(--sans); text-transform: uppercase; letter-spacing: .14em; }
+.footer-logo-section h5 { font-family: var(--accent); letter-spacing: .12em; }
+.search-overlay input { font-family: var(--heading); font-size: 3.6rem; }
