@@ -22,7 +22,8 @@ amaltaas website/
 ├── preview/                 23 screenshots of the finished Amaltas template (desktop + mobile)
 └── tools/
     ├── build_assets.py      regenerates site/assets from the brand images in ../advanced_ig_reel/assets
-    └── shoot.js             renders every page with Playwright for a visual check
+    ├── shoot.js             renders every page with Playwright for a visual check
+    └── mobile_audit.js      phone/tablet check: sideways scroll, small text, small tap targets
 ```
 
 ## Open it
